@@ -1,0 +1,26 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --wabo-blue: #1e3a5f;
+  --wabo-gold: #c9a227;
+  --afh-green: #2d5a3d;
+  --afh-cream: #f5f0e6;
+}
+
+body {
+  @apply bg-afh-cream text-gray-900 antialiased;
+}
+
+@layer components {
+  .card-cookbook {
+    @apply rounded-xl border-2 border-wabo-blue/20 bg-white p-6 shadow-lg;
+  }
+  .badge-waco {
+    @apply inline-flex rounded-full bg-wabo-blue/10 px-2.5 py-0.5 text-xs font-medium text-wabo-blue;
+  }
+  .badge-moltbot {
+    @apply inline-flex rounded-full bg-amber-100 px-2.5 py-0.5 text-xs font-medium text-amber-800;
+  }
+}
